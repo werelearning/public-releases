@@ -9,6 +9,7 @@
 | 项目 | 当前版本 | 适用系统 | 简介 | 直接下载 |
 | --- | --- | --- | --- | --- |
 | **《楚汉纵横》Chuhan Xiangqi** | `v1.0.0` | Windows 10/11 64 位 | 纯离线中国象棋（皮卡鱼大师级引擎、1–3 候选支招、白话飞刀与陷阱解说、通用竞赛棋例、棋谱保存与导入） | [ChuhanXiangqi-v1.0.0-Windows-x64-Portable.zip](https://github.com/werelearning/public-releases/releases/download/chuhan-xiangqi-v1.0.0/ChuhanXiangqi-v1.0.0-Windows-x64-Portable.zip) |
+| **《反应之塔》Reaction Tower** | `v0.5.0` | Windows 10/11 64 位 | 纯离线有机人名反应学习与速查工具（120 反应分步弯箭头机理卡、120 张完整机理图、2,505 条错因解析、速览重点、118 元素周期表） | [ReactionTower-v0.5.0-Windows-x64-Portable.zip](https://github.com/werelearning/public-releases/releases/download/reaction-tower-v0.5.0/ReactionTower-v0.5.0-Windows-x64-Portable.zip) |
 
 ---
 
@@ -35,3 +36,31 @@
 - **开源许可**：
   - 内置官方 [Pikafish](https://github.com/official-pikafish/Pikafish) 引擎遵循 **GPLv3** 开源协议，完整许可与声明文件已随包附带于 `engines/pikafish/` 目录中；
   - 内置 Python 3.14.9 Windows Embeddable Package 遵循 **PSF-2.0** 协议。
+
+---
+
+## 《反应之塔》（Reaction Tower）v0.5.0
+
+- **发布页**：[reaction-tower-v0.5.0](https://github.com/werelearning/public-releases/releases/tag/reaction-tower-v0.5.0)
+- **直接下载**：[ReactionTower-v0.5.0-Windows-x64-Portable.zip](https://github.com/werelearning/public-releases/releases/download/reaction-tower-v0.5.0/ReactionTower-v0.5.0-Windows-x64-Portable.zip)
+
+### 核心特性
+- **120 个经典有机人名反应**：内置 1,879 张分子结构图与分步弯箭头动画（涵盖羰基缩合、重排、氧化还原、周环/自由基/芳环取代、金属催化与杂环合成），并配备 120 张可缩放拖拽的完整机理图（按 `M` 查看）。
+- **无扣心诊断式学习**：不设扣心与淘汰机制，完整过完每一座塔以暴露薄弱点；答错自动标为「不清晰」，答对但心里没底可按 `U` 标为「蒙对的」，结算页可按 `V` 逐题回看错题。
+- **全量展开式解析与存疑记录**：涵盖全部 475 道选择题与 360 道主产物题的 2,505 条错误选项逐条错因解析（AI 撰写并经独立复查），支持按 `F` 键记录存疑解析到本地清单。
+- **图鉴速览重点与文献溯源**：主菜单按 `G` 进入速览重点，支持按阶段 / 仅不清晰筛选与 `← →` 翻页；按 `R` 查看经核对的参考文献、引用原因与 DOI/Crossref 检索入口。
+- **118 号元素周期表与划词复制**：内置 PubChem 数据与 95 张单质实物高清照片（支持点击放大），全界面文字支持左键划选与 `Ctrl+C` / 右键一键复制。
+
+### 使用说明
+1. 下载压缩包后，**请先全部解压到任意本地文件夹**（切勿直接在压缩包预览窗口内双击运行）。
+2. 双击 `反应之塔.exe` 即可启动，无需安装 Python 或任何第三方库，断网即可完整使用。
+3. 学习进度与存疑记录自动保存在解压目录的 `save.json` 与 `flagged_explanations.json` 中（若目录只读则回退至 `%APPDATA%\ReactionTower\`），拷贝文件夹或存档即可迁移进度。
+4. 可选：若有 Kürti–Czakó（`Strategic*.pdf`）或 March（`March*.pdf`）教材 PDF，可放到同级 `books\` 目录，参考文献中的教材条目即可离线直开。
+
+### 文件校验与数据/图像署名
+- **文件大小**：`44.79 MiB`（`46,964,032` 字节）
+- **SHA-256**：`2f3a0c6979270694c03fbc1ede0870ec0e90943e140e4de80b5160ddc9b8cce8`
+- **数据与图像来源**：
+  - 反应内容与文献核对参考 Kürti–Czakó《Strategic Applications of Named Reactions in Organic Synthesis》与 March 第 7 版中文版；
+  - 完整机理图来自 Wikimedia Commons / Wikipedia 与 Organic Chemistry Portal；
+  - 元素周期表数值来自 PubChem (NIH) Periodic Table，单质实物图像来自 Wikimedia Commons / images-of-elements（CC BY 许可）。
